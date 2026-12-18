@@ -26,4 +26,17 @@ jobs:
       - name: Criar projeto Android
         run: |
           npx cap add android
-          bash
+          bash scripts/setup-android.sh
+          npx cap sync android
+
+      - name: Compilar APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Enviar APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: 3-noites-no-gdbp-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
