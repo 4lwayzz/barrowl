@@ -1,6 +1,6 @@
-Caution
+> [!CAUTION]
+> Esse é o unico e original port de TNAG que irá existir, nao baixe de outros lugares sem ser o site ou o proprio repositório.
 
-Esse é o unico port de fnaf gdbp que vai existir, sim irá ter outras versoes porém por enquanto é apenas isso.
 
 
 ## Instalar no celular
