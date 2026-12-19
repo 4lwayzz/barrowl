@@ -29,3 +29,7 @@ No Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
 # PREVIEW
 <img width="1207" height="877" alt="image" src="https://github.com/user-attachments/assets/71037cd6-b553-43a5-9a34-49c8d75328d4" />
+
+
+
+Consulta a [documentação oficial](https://3-noites-no-gdbp-tnag.vercel.app/) para mais detalhes.
