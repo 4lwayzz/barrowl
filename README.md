@@ -21,9 +21,9 @@ Precisa de Node.js 20+, Java 21 e Android Studio.
 
 No Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
-# IMPORTANTE
+> [!IMPORTANT]
+> Nao, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar
 
-N, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar
 
 # PREVIEW
 <img width="1207" height="877" alt="image" src="https://github.com/user-attachments/assets/71037cd6-b553-43a5-9a34-49c8d75328d4" />
