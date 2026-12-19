@@ -21,8 +21,7 @@ Precisa de Node.js 20+, Java 21 e Android Studio.
 
 No Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
-## Se você editar o jogo
+# IMPORTANTE
 
-Mude `www/index.html`, suba de novo para o GitHub e o APK é gerado outra vez.
-O APK gerado é de debug (assinado com chave de teste): serve para instalar e jogar,
-mas não para publicar na Play Store.
+N, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar
+<img width="1207" height="877" alt="image" src="https://github.com/user-attachments/assets/71037cd6-b553-43a5-9a34-49c8d75328d4" />
