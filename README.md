@@ -1,6 +1,8 @@
 > [!CAUTION]
 > Esse é o unico e original port de TNAG que irá existir, nao baixe de outros lugares sem ser o site ou o proprio repositório.
 
+> [!WARNING]
+> Não, isso não é realmente um jogo, é apenas um projeto para se divertir.
 
 
 ## Instalar no celular
@@ -22,7 +24,7 @@ Precisa de Node.js 20+, Java 21 e Android Studio.
 No Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
 > [!IMPORTANT]
-> Nao, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar
+> Nao, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar, caso tenha bugs me informe e irei resolver mais rápido possível.
 
 
 # PREVIEW
