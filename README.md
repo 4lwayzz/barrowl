@@ -24,7 +24,7 @@ Precisa de Node.js 20+, Java 21 e Android Studio.
 No Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**.
 
 > [!IMPORTANT]
-> Nao, esse jogo nao estará na play store pois é muito trabalho e a play store tem que aceitar, caso tenha bugs me informe e irei resolver mais rápido possível.
+> Esse repositório vai ter todos os tnags, 1 e 2 por enquanto nos releases.
 
 
 # PREVIEW
